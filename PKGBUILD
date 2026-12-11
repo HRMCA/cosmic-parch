@@ -11,6 +11,7 @@ depends=(
 	"cosmic-panel"
 	"cosmic-applets"
 	"cosmic-workspaces"
+	"parch-modern-backgrounds"
 	"qt5ct"
 	"qt6ct-kde"
 )
