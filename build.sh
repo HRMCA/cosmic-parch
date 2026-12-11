@@ -5,4 +5,4 @@ cd rootfs
 zip -r ../build/rootfs.zip ./*
 cd ../build
 cp ../PKGBUILD .
-makepkg -scd
+makepkg -sc
