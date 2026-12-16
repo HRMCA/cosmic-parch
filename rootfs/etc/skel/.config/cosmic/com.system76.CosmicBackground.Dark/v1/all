@@ -1,6 +1,6 @@
 (
     output: "all",
-    source: Path("/usr/share/backgrounds/parch-modern-backgrounds/Parch-Dream_Dark.png"),
+    source: Path("/usr/share/backgrounds/parch-forth-anniversary/Parch-forth-anniversary-4-dark.png"),
     filter_by_theme: false,
     rotation_frequency: 3600,
     transition_duration: 500,

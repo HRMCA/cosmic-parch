@@ -11,7 +11,7 @@ depends=(
 	"cosmic-panel"
 	"cosmic-applets"
 	"cosmic-workspaces"
-	"parch-modern-backgrounds"
+	"parch-wallpaper-forth-anniversary"
 	"qt5ct"
 	"qt6ct-kde"
 )
